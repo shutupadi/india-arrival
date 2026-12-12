@@ -1,26 +1,115 @@
 @import "tailwindcss";
 
+/* ------------------------------------------------------------------
+   Design tokens (see DESIGN_SYSTEM.md). Light is the default; dark mode
+   follows the operating system preference.
+------------------------------------------------------------------- */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-bg: #faf9f6;
+  --color-bg-subtle: #f0f3ef;
+  --color-surface: #ffffff;
+  --color-text: #18251f;
+  --color-text-muted: #4a5a52;
+  --color-border: #dfe4dd;
+  --color-brand: #174c3c;
+  --color-brand-hover: #0f3a2d;
+  --color-brand-soft: #e3ece7;
+  --color-on-brand: #ffffff;
+  --color-accent: #d97736;
+  --color-accent-text: #a4501b; /* AA on light backgrounds */
+  --color-accent-soft: #fbeee4;
+  --color-danger: #b42318;
+  --color-danger-soft: #fdecea;
+  --color-focus: #d97736;
+  color-scheme: light;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --color-bg: #101714;
+    --color-bg-subtle: #16201c;
+    --color-surface: #1a2520;
+    --color-text: #e8eeea;
+    --color-text-muted: #a9b8b0;
+    --color-border: #2c3a33;
+    --color-brand: #7cc4a6;
+    --color-brand-hover: #9ad4bb;
+    --color-brand-soft: #1f3129;
+    --color-on-brand: #0b1511;
+    --color-accent: #e89a63;
+    --color-accent-text: #f0b088;
+    --color-accent-soft: #2e231b;
+    --color-danger: #f97066;
+    --color-danger-soft: #3a1d1a;
+    --color-focus: #e89a63;
+    color-scheme: dark;
   }
 }
 
+@theme inline {
+  --color-bg: var(--color-bg);
+  --color-bg-subtle: var(--color-bg-subtle);
+  --color-surface: var(--color-surface);
+  --color-text: var(--color-text);
+  --color-muted: var(--color-text-muted);
+  --color-border: var(--color-border);
+  --color-brand: var(--color-brand);
+  --color-brand-hover: var(--color-brand-hover);
+  --color-brand-soft: var(--color-brand-soft);
+  --color-on-brand: var(--color-on-brand);
+  --color-accent: var(--color-accent);
+  --color-accent-text: var(--color-accent-text);
+  --color-accent-soft: var(--color-accent-soft);
+  --color-danger: var(--color-danger);
+  --color-danger-soft: var(--color-danger-soft);
+
+  --font-sans:
+    var(--font-inter), var(--font-script, ui-sans-serif), "Noto Sans", "PingFang SC", "Hiragino Sans", "Microsoft YaHei",
+    "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  --font-serif: var(--font-fraunces), var(--font-script, ui-serif), Georgia, "Noto Serif", serif;
+
+  --radius-card: 1.25rem;
+  --radius-control: 0.75rem;
+  --shadow-soft: 0 1px 2px rgb(24 37 31 / 0.06), 0 4px 16px rgb(24 37 31 / 0.05);
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-rendering: optimizeLegibility;
+}
+
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+/* Visible, consistent keyboard focus */
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+  border-radius: 0.5rem;
+}
+
+/* Scripts that need more line height */
+html[lang="hi-IN"],
+html[lang="ne"],
+html[lang="bn"],
+html[lang="th"] {
+  line-height: 1.7;
+}
+/* The editorial serif is Latin-only; non-Latin headings use the interface font */
+html:not([data-script="latin"]) .font-serif {
+  font-family: var(--font-sans);
+  letter-spacing: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

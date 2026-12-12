@@ -15,3 +15,8 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
 
 <!-- END:nextjs-agent-upgrade -->
+
+## Project rules (India Arrival)
+
+Read `DEVELOPMENT_STATUS.md` before changing code, and update it plus `CHANGELOG.md` when you finish a phase.
+Never add travel facts without a source and verification date. All UI text goes through `src/messages/en.json`.

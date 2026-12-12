@@ -1,0 +1,78 @@
+{
+  "Common": {
+    "skipToContent": "Aller au contenu principal",
+    "inDevelopment": "En développement",
+    "phase": "Phase {phase}",
+    "learnMore": "En savoir plus",
+    "menu": "Menu",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "close": "Fermer"
+  },
+  "Nav": {
+    "explore": "Explorer l'Inde",
+    "plan": "Préparer votre voyage",
+    "essentials": "L'essentiel",
+    "safety": "Sécurité",
+    "myTrips": "Mes voyages",
+    "signIn": "Se connecter",
+    "home": "Accueil"
+  },
+  "Language": {
+    "label": "Langue",
+    "choose": "Choisir une langue",
+    "switch": "Changer",
+    "dismiss": "Non merci"
+  },
+  "Currency": {
+    "label": "Devise",
+    "choose": "Choisissez votre devise",
+    "search": "Rechercher une devise"
+  },
+  "Footer": {
+    "explore": "Explorer",
+    "privacy": "Confidentialité",
+    "accessibility": "Accessibilité",
+    "emergency": "En cas d'urgence en Inde, composez le 112."
+  },
+  "Home": {
+    "hero": {
+      "eyebrow": "Pour les visiteurs internationaux",
+      "title": "L'Inde, en toute simplicité.",
+      "subtitle": "Préparez votre voyage, découvrez des lieux incroyables et parcourez l'Inde en toute confiance.",
+      "primaryCta": "Préparer ma visite",
+      "secondaryCta": "Explorer l'Inde librement",
+      "reassurance": "Gratuit. Sans compte."
+    },
+    "purpose": {
+      "title": "Qu'est-ce qui vous amène en Inde ?",
+      "subtitle": "Choisissez un motif et nous vous montrerons l'essentiel pour votre visite."
+    }
+  },
+  "Purposes": {
+    "vacation": {
+      "title": "Vacances et découverte",
+      "short": "Lieux, trajets et itinéraires pour votre voyage."
+    },
+    "medical": {
+      "title": "Soins médicaux",
+      "short": "Hôpitaux, logistique et hébergement pour patients et accompagnants."
+    },
+    "education": {
+      "title": "Études",
+      "short": "Universités, bourses et vos premières semaines."
+    },
+    "business": {
+      "title": "Affaires",
+      "short": "Quartiers, accès et usages professionnels."
+    },
+    "spirituality": {
+      "title": "Spiritualité et bien-être",
+      "short": "Yoga, retraites et lieux sacrés."
+    },
+    "family": {
+      "title": "Rendre visite à des proches",
+      "short": "Arriver, se déplacer et que faire ensemble."
+    }
+  }
+}
