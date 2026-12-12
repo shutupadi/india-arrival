@@ -1,0 +1,79 @@
+{
+  "Common": {
+    "skipToContent": "Zum Hauptinhalt springen",
+    "inDevelopment": "In Entwicklung",
+    "phase": "Phase {phase}",
+    "learnMore": "Mehr erfahren",
+    "menu": "Menü",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen",
+    "close": "Schließen"
+  },
+  "Nav": {
+    "explore": "Indien entdecken",
+    "plan": "Reise planen",
+    "essentials": "Reisewissen",
+    "safety": "Sicherheit",
+    "myTrips": "Meine Reisen",
+    "signIn": "Anmelden",
+    "home": "Startseite"
+  },
+  "Language": {
+    "label": "Sprache",
+    "choose": "Sprache wählen",
+    "switch": "Wechseln",
+    "dismiss": "Nein, danke",
+    "save": "Meine Spracheinstellung für künftige Besuche speichern"
+  },
+  "Currency": {
+    "label": "Währung",
+    "choose": "Währung wählen",
+    "search": "Währungen suchen"
+  },
+  "Footer": {
+    "explore": "Entdecken",
+    "privacy": "Datenschutz",
+    "accessibility": "Barrierefreiheit",
+    "emergency": "Im Notfall in Indien wählen Sie 112."
+  },
+  "Home": {
+    "hero": {
+      "eyebrow": "Für internationale Reisende",
+      "title": "Indien, ganz einfach.",
+      "subtitle": "Planen Sie Ihre Reise, entdecken Sie unglaubliche Orte und reisen Sie selbstbewusst durch Indien.",
+      "primaryCta": "Meinen Besuch planen",
+      "secondaryCta": "Indien frei entdecken",
+      "reassurance": "Kostenlos. Kein Konto nötig."
+    },
+    "purpose": {
+      "title": "Was führt Sie nach Indien?",
+      "subtitle": "Wählen Sie einen Reisezweck und wir zeigen Ihnen, was für Ihren Besuch wichtig ist."
+    }
+  },
+  "Purposes": {
+    "vacation": {
+      "title": "Urlaub & Entdecken",
+      "short": "Orte, Routen und Reisepläne für Ihre Reise."
+    },
+    "medical": {
+      "title": "Medizinische Behandlung",
+      "short": "Kliniken, Organisation und Unterkünfte für Patienten und Begleitpersonen."
+    },
+    "education": {
+      "title": "Studium",
+      "short": "Universitäten, Stipendien und Ihre ersten Wochen."
+    },
+    "business": {
+      "title": "Geschäftsreise",
+      "short": "Geschäftsviertel, Anbindung und Etikette."
+    },
+    "spirituality": {
+      "title": "Spiritualität & Wellness",
+      "short": "Yoga, Retreats und heilige Orte."
+    },
+    "family": {
+      "title": "Freunde & Familie besuchen",
+      "short": "Anreise, unterwegs sein und gemeinsame Unternehmungen."
+    }
+  }
+}

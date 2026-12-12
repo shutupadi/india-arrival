@@ -1,0 +1,79 @@
+{
+  "Common": {
+    "skipToContent": "Ir al contenido principal",
+    "inDevelopment": "En desarrollo",
+    "phase": "Fase {phase}",
+    "learnMore": "Más información",
+    "menu": "Menú",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "close": "Cerrar"
+  },
+  "Nav": {
+    "explore": "Explorar India",
+    "plan": "Planifica tu viaje",
+    "essentials": "Información esencial",
+    "safety": "Seguridad",
+    "myTrips": "Mis viajes",
+    "signIn": "Iniciar sesión",
+    "home": "Inicio"
+  },
+  "Language": {
+    "label": "Idioma",
+    "choose": "Elige un idioma",
+    "switch": "Cambiar",
+    "dismiss": "No, gracias",
+    "save": "Guardar mi preferencia de idioma para próximas visitas"
+  },
+  "Currency": {
+    "label": "Moneda",
+    "choose": "Elige tu moneda",
+    "search": "Buscar monedas"
+  },
+  "Footer": {
+    "explore": "Explorar",
+    "privacy": "Privacidad",
+    "accessibility": "Accesibilidad",
+    "emergency": "En una emergencia en India, marca el 112."
+  },
+  "Home": {
+    "hero": {
+      "eyebrow": "Para visitantes internacionales",
+      "title": "India, más fácil.",
+      "subtitle": "Planifica tu viaje, descubre lugares increíbles y recorre India con confianza.",
+      "primaryCta": "Planificar mi visita",
+      "secondaryCta": "Explorar India libremente",
+      "reassurance": "Gratis. Sin necesidad de cuenta."
+    },
+    "purpose": {
+      "title": "¿Qué te trae a India?",
+      "subtitle": "Elige un motivo y te mostraremos lo importante para tu visita."
+    }
+  },
+  "Purposes": {
+    "vacation": {
+      "title": "Vacaciones y exploración",
+      "short": "Lugares, rutas e itinerarios para tu viaje."
+    },
+    "medical": {
+      "title": "Tratamiento médico",
+      "short": "Hospitales, logística y alojamiento para pacientes y acompañantes."
+    },
+    "education": {
+      "title": "Educación",
+      "short": "Universidades, becas y tus primeras semanas."
+    },
+    "business": {
+      "title": "Negocios",
+      "short": "Zonas, conectividad y etiqueta."
+    },
+    "spirituality": {
+      "title": "Espiritualidad y bienestar",
+      "short": "Yoga, retiros y lugares sagrados."
+    },
+    "family": {
+      "title": "Visitar a amigos y familia",
+      "short": "Cómo llegar, moverse y qué hacer juntos."
+    }
+  }
+}

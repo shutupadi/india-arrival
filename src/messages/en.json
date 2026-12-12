@@ -1,0 +1,384 @@
+{
+  "Common": {
+    "skipToContent": "Skip to main content",
+    "inDevelopment": "In development",
+    "phase": "Phase {phase}",
+    "learnMore": "Learn more",
+    "officialSource": "Official source",
+    "source": "Source: {publisher}",
+    "lastVerified": "Last verified {date}",
+    "opensInNewTab": "(opens in a new tab)",
+    "backToHome": "Back to home",
+    "close": "Close",
+    "menu": "Menu",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "notOfficial": "India Arrival is an independent guide, not a government website. Always confirm visa, health and immigration rules with official sources."
+  },
+  "Nav": {
+    "primaryLabel": "Main navigation",
+    "explore": "Explore India",
+    "plan": "Plan Your Trip",
+    "essentials": "Travel Essentials",
+    "safety": "Safety",
+    "myTrips": "My Trips",
+    "signIn": "Sign In",
+    "home": "Home"
+  },
+  "Language": {
+    "label": "Language",
+    "choose": "Choose a language",
+    "current": "Current language: {language}",
+    "statusComplete": "Fully translated",
+    "statusPartial": "{percent}% translated · rest in English",
+    "statusFallback": "English for now",
+    "statusDraft": "Draft translation, awaiting human review",
+    "note": "Pages fall back to English where a translation is not ready yet. Safety and medical content is translated only after human review.",
+    "suggestion": "{language} is available. Would you like to switch?",
+    "suggestionPartial": "{language} is partly translated. Would you like to switch?",
+    "switch": "Switch",
+    "dismiss": "No, thanks",
+    "save": "Save my language preference for future visits"
+  },
+  "Currency": {
+    "label": "Currency",
+    "choose": "Choose your currency",
+    "current": "Prices shown in {currency}",
+    "note": "Indian prices are always shown in rupees (₹) with an approximate conversion.",
+    "search": "Search currencies",
+    "noResults": "No currency matches “{query}”."
+  },
+  "Footer": {
+    "tagline": "An independent companion for visiting India: plan, discover and travel with confidence.",
+    "explore": "Explore",
+    "purposes": "Why you're visiting",
+    "company": "About",
+    "about": "About India Arrival",
+    "editorial": "How we verify information",
+    "privacy": "Privacy",
+    "accessibility": "Accessibility",
+    "rights": "© {year} {brand}. Built for travellers from everywhere.",
+    "emergency": "In an emergency in India, dial 112."
+  },
+  "Home": {
+    "metaTitle": "India, made simple · Plan your visit with confidence",
+    "metaDescription": "Plan your journey to India, discover places, understand transport and costs, and travel with confidence. Free, independent and built for international visitors.",
+    "hero": {
+      "eyebrow": "For international visitors",
+      "title": "India, made simple.",
+      "subtitle": "Plan your journey, discover incredible places and travel across India with confidence.",
+      "primaryCta": "Plan my visit",
+      "secondaryCta": "Explore India freely",
+      "reassurance": "Free to use. No account needed."
+    },
+    "purpose": {
+      "title": "What brings you to India?",
+      "subtitle": "Choose a purpose and we'll show what matters for your visit.",
+      "primaryBadge": "Full guide"
+    },
+    "destinations": {
+      "title": "Popular destinations",
+      "subtitle": "Researched guides for our first 20 destinations are being written now. Each one will list its sources and the date it was last checked.",
+      "cta": "See all destinations"
+    },
+    "planner": {
+      "title": "Plan your own itinerary",
+      "body": "A day-by-day planner with notes, checklists, costs and maps. It will work without an account and keep your trips on your device.",
+      "cta": "Open My Trips"
+    },
+    "essentials": {
+      "title": "Before you arrive",
+      "body": "Visas, money, SIM cards, etiquette and what to pack, with links to the official sources that change most often.",
+      "cta": "Read travel essentials"
+    },
+    "safety": {
+      "title": "Solo and women travellers",
+      "body": "Practical guidance for travelling on your own, with official emergency numbers and assistance services. Turn on women-focused or solo recommendations without telling us your gender.",
+      "cta": "Visit the Safety Centre"
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": {
+        "free": {
+          "q": "Is India Arrival free?",
+          "a": "Yes. Exploring, planning and the Safety Centre are free. Emergency information will always be free and ad-free."
+        },
+        "account": {
+          "q": "Do I need an account?",
+          "a": "No. You can explore and plan without signing up. Accounts, when they arrive, will only add syncing across devices and sharing with travel companions."
+        },
+        "sources": {
+          "q": "Where does your information come from?",
+          "a": "From official government sources and our own research. Every factual page shows where its information came from and when it was last checked."
+        },
+        "official": {
+          "q": "Is this an official government website?",
+          "a": "No. India Arrival is independent. For visas, apply only through the official Government of India website, which we link to."
+        },
+        "languages": {
+          "q": "Which languages are available?",
+          "a": "English is complete. Other languages are being added; the language menu shows how much of each is translated."
+        }
+      }
+    }
+  },
+  "Purposes": {
+    "vacation": {
+      "title": "Vacation & Exploration",
+      "short": "Places, routes and itineraries for your trip.",
+      "intro": "Whether it's your first visit or your fifth, we help you choose where to go, how to get around and what things should cost.",
+      "metaDescription": "Plan a holiday in India: destinations, itineraries, transport and realistic costs for international visitors."
+    },
+    "medical": {
+      "title": "Medical Treatment",
+      "short": "Hospitals, logistics and stays for patients and companions.",
+      "intro": "We help you research hospitals using sourced facts and organise the journey around your treatment. We never give medical advice or rank clinical quality.",
+      "metaDescription": "Organise medical travel to India: research hospitals with sourced information, plan stays, transport and companion logistics."
+    },
+    "education": {
+      "title": "Education",
+      "short": "Universities, scholarships and your first weeks.",
+      "intro": "Discover institutions and courses, compare verified facts and plan your move, from the airport to your first 30 days.",
+      "metaDescription": "Study in India as an international student: universities, scholarships, official application links and relocation planning."
+    },
+    "business": {
+      "title": "Business",
+      "short": "Districts, connectivity and etiquette.",
+      "intro": "Find well-connected areas, plan local transport and understand business etiquette for your meetings.",
+      "metaDescription": "Business travel to India: districts, airport connectivity, local transport and etiquette."
+    },
+    "spirituality": {
+      "title": "Spirituality & Wellness",
+      "short": "Yoga, retreats and sacred places.",
+      "intro": "Plan visits to sacred places and wellness experiences with respect for local customs and verified providers.",
+      "metaDescription": "Spiritual and wellness travel in India: yoga, retreats, pilgrimage routes and temple etiquette."
+    },
+    "family": {
+      "title": "Visiting Friends & Family",
+      "short": "Getting there, getting around, things to do.",
+      "intro": "Sort out airport transfers, travel between cities and find things to do together while you visit people you love.",
+      "metaDescription": "Visiting friends and family in India: airport transfers, intercity travel and family-friendly activities."
+    }
+  },
+  "PurposePage": {
+    "helpTitle": "How we'll help",
+    "helpNote": "We're building this in stages. Each feature shows the roadmap phase it belongs to.",
+    "resourcesTitle": "Official resources",
+    "startTitle": "Start now",
+    "startExplore": "Explore destinations",
+    "startEssentials": "Read travel essentials",
+    "startSafety": "Visit the Safety Centre",
+    "otherPurposes": "Other reasons to visit",
+    "features": {
+      "destinations": "Destination guides with sources and verification dates",
+      "hiddenGems": "Lesser-known places, shared responsibly",
+      "itinerary": "Day-by-day itinerary planner with notes and checklists",
+      "transport": "Transport comparisons, including a beginner's railway guide",
+      "stays": "Accommodation by neighbourhood, with clear partner disclosures",
+      "hospitals": "Hospital discovery by city and speciality, using sourced facts",
+      "nearbyStays": "Accommodation near hospitals",
+      "companion": "Logistics for travelling companions",
+      "checklist": "Medical travel preparation checklist",
+      "universities": "University and course discovery",
+      "scholarships": "Scholarship discovery",
+      "compare": "Side-by-side comparison of verified institution data",
+      "relocation": "A planner for your first 30 days in India",
+      "housing": "Campus accommodation and student housing",
+      "districts": "Business districts and airport connectivity",
+      "coworking": "Coworking spaces and conference venues",
+      "etiquette": "Business etiquette",
+      "yoga": "Yoga, meditation and verified wellness providers",
+      "pilgrimage": "Pilgrimage routes and religious destinations",
+      "templeEtiquette": "Temple etiquette and cultural guidance",
+      "airport": "Airport transfer options",
+      "intercity": "Travel between cities",
+      "familyActivities": "Family-friendly activities and local experiences"
+    }
+  },
+  "Resources": {
+    "eVisa": {
+      "title": "Indian e-Visa (official)",
+      "description": "Apply for an Indian e-Visa only on the Government of India website."
+    },
+    "fakeVisaAdvisory": {
+      "title": "Beware of fake e-Visa websites",
+      "description": "An official advisory from an Indian consulate about unofficial sites that charge extra fees."
+    },
+    "tourismMinistry": {
+      "title": "Ministry of Tourism",
+      "description": "The Government of India's tourism ministry."
+    },
+    "studyInIndia": {
+      "title": "Study in India",
+      "description": "The Ministry of Education's portal for international students."
+    },
+    "erss": {
+      "title": "Emergency Response Support System (112)",
+      "description": "Information on India's 112 emergency number from the Ministry of Home Affairs."
+    },
+    "touristHelpline": {
+      "title": "24x7 multilingual tourist helpline",
+      "description": "Ministry of Tourism announcement of the toll-free tourist helpline."
+    }
+  },
+  "Explore": {
+    "metaTitle": "Explore India",
+    "metaDescription": "Discover destinations across India. Researched guides with sources and verification dates.",
+    "title": "Explore India",
+    "subtitle": "We're researching detailed guides for our first 20 destinations. Here's where we're starting.",
+    "searchLabel": "Filter destinations",
+    "searchPlaceholder": "Search by city or state",
+    "count": "{count, plural, =0 {No destinations match} one {# destination} other {# destinations}}",
+    "empty": "No destinations match “{query}”. Try a city or state name.",
+    "guideStatus": "Guide in research",
+    "comingTitle": "Coming next",
+    "comingBody": "Filters for season, budget, interests, accessibility and travel style, hidden gems, and destination pages with maps, costs and etiquette."
+  },
+  "Plan": {
+    "metaTitle": "Plan your trip to India",
+    "metaDescription": "Start planning your visit to India by choosing why you're travelling.",
+    "title": "Plan your trip",
+    "subtitle": "Tell us why you're visiting and we'll focus on what matters to you.",
+    "stepsTitle": "What planning will look like",
+    "steps": {
+      "purpose": "Choose your purpose",
+      "basics": "Add dates, arrival city and who's travelling (all optional)",
+      "preferences": "Pick preferences like food, accessibility and pace",
+      "itinerary": "Get a day-by-day plan you can edit freely"
+    },
+    "stepsNote": "Step 1 is ready now. Guided planning arrives with the itinerary planner."
+  },
+  "Essentials": {
+    "metaTitle": "Travel essentials for India",
+    "metaDescription": "What to know before arriving in India: visas, money, connectivity, etiquette and packing, with official sources.",
+    "title": "Travel essentials",
+    "subtitle": "What to sort out before you arrive. Rules that change often link straight to official sources.",
+    "officialTitle": "Start with official sources",
+    "topicsTitle": "Topics we're researching",
+    "topics": {
+      "visa": "Visas and immigration",
+      "arrival": "Arrival and customs",
+      "connectivity": "SIM cards, eSIMs and internet",
+      "money": "Money, cards, ATMs and UPI",
+      "insurance": "Travel insurance",
+      "power": "Electricity and plug adapters",
+      "weather": "Weather and seasons",
+      "packing": "Packing",
+      "food": "Food and drinking water",
+      "etiquette": "Local customs, tipping and religious etiquette",
+      "holidays": "Public holidays and festivals",
+      "apps": "Useful apps to download"
+    },
+    "converter": {
+      "title": "Currency converter",
+      "amountInr": "Amount in Indian rupees (₹)",
+      "approx": "Approximately",
+      "invalid": "Enter an amount of zero or more.",
+      "loading": "Loading exchange rates…",
+      "error": "Exchange rates are unavailable right now. Please try again later.",
+      "retry": "Try again",
+      "updated": "Rates updated {date} · {provider}",
+      "fixtureWarning": "Sample rates for development only. These are not real exchange rates.",
+      "attribution": "Rates by ExchangeRate-API",
+      "disclaimer": "Approximate values for planning. Banks, cards and exchange counters use their own rates and fees."
+    }
+  },
+  "Safety": {
+    "metaTitle": "Safety Centre",
+    "metaDescription": "Official emergency numbers for India, tourist helpline and safety guidance for international visitors.",
+    "title": "Safety Centre",
+    "subtitle": "Official emergency contacts first. More guidance for solo, women, senior and first-time travellers is on the way.",
+    "emergencyTitle": "Emergency numbers",
+    "call": "Call {number}",
+    "contacts": {
+      "emergency": {
+        "label": "Emergency (police, fire, ambulance)",
+        "detail": "India's national emergency number under the Emergency Response Support System."
+      },
+      "touristHelpline": {
+        "label": "Tourist helpline (toll-free, 24x7)",
+        "detail": "Multilingual helpline run by the Ministry of Tourism."
+      },
+      "touristHelplineShort": {
+        "label": "Tourist helpline short code",
+        "detail": "Short code for the same multilingual tourist helpline."
+      }
+    },
+    "disclaimer": "India Arrival does not dispatch emergency services. In an emergency, call 112 directly.",
+    "comingTitle": "Coming in the Safety Centre",
+    "coming": {
+      "women": "Resources for solo women travellers, including late-night arrival planning",
+      "solo": "Solo traveller tools: trusted contacts and optional itinerary sharing",
+      "embassies": "Embassy and consulate directory",
+      "lost": "What to do about a lost passport or luggage",
+      "scams": "Common scams and how to avoid them",
+      "offline": "Emergency information saved for offline use"
+    },
+    "groupsTitle": "Guidance for every traveller",
+    "groups": "Solo women, solo men, first-time visitors, families, seniors, students, LGBTQ+ travellers and travellers with disabilities."
+  },
+  "Trips": {
+    "metaTitle": "My Trips",
+    "title": "My Trips",
+    "emptyTitle": "No trips yet",
+    "emptyBody": "The trip planner is the next big piece we're building. Trips will be saved on your device, so you won't need an account.",
+    "explore": "Explore destinations",
+    "purpose": "Choose your purpose"
+  },
+  "SignIn": {
+    "metaTitle": "Sign in",
+    "title": "Accounts are coming later",
+    "body": "Everything on India Arrival works without an account. When accounts arrive, they'll let you sync trips across devices and plan with companions, and you'll be able to bring trips you made as a guest.",
+    "cta": "Start exploring"
+  },
+  "About": {
+    "metaTitle": "About",
+    "title": "About India Arrival",
+    "body1": "India Arrival helps international visitors plan and enjoy time in India, whether they come for a holiday, medical treatment, study, business, spiritual reasons or to see family.",
+    "body2": "We want visitors to feel confident travelling independently: clear information, honest prices, practical safety guidance and tools that work on a phone with a weak connection.",
+    "body3": "We're an early-stage, independent project. We'll be clear about what's ready and what's still being built."
+  },
+  "Editorial": {
+    "metaTitle": "How we verify information",
+    "title": "How we verify information",
+    "intro": "Travel information goes out of date. This is how we keep ours trustworthy.",
+    "points": {
+      "sources": "Every factual page lists its sources, with official sources preferred for visas, emergency contacts, health and immigration.",
+      "dates": "Every page shows when it was last verified, and time-sensitive information has a scheduled review date.",
+      "noInvention": "We don't publish invented prices, ratings, reviews, availability or safety scores.",
+      "labels": "We label official prices, live quotes, researched ranges and community estimates differently.",
+      "independence": "Sponsored placements are always labelled, and money never changes safety guidance or hospital comparisons.",
+      "translation": "Safety and medical content is translated only after human review."
+    }
+  },
+  "Privacy": {
+    "metaTitle": "Privacy",
+    "title": "Privacy",
+    "intro": "Our approach is simple: collect as little as possible.",
+    "points": {
+      "local": "Your language and currency choices are stored in your browser.",
+      "noAccount": "You don't need an account, and we don't ask for your name or email to use the site.",
+      "location": "We'll only ask for your location when a feature needs it, and never share it without your explicit action.",
+      "noSensitive": "We don't collect passport copies, medical records or identity documents.",
+      "noSale": "We never sell personal information."
+    },
+    "draft": "This is a plain-language summary. A full privacy policy will be published before accounts launch."
+  },
+  "Accessibility": {
+    "metaTitle": "Accessibility",
+    "title": "Accessibility",
+    "intro": "We aim to meet WCAG 2.2 level AA so everyone can plan a visit to India independently.",
+    "points": {
+      "keyboard": "Everything can be used with a keyboard.",
+      "contrast": "Text meets colour-contrast guidelines in light and dark mode.",
+      "motion": "Animations are minimal and switch off when your device asks for reduced motion.",
+      "rtl": "Right-to-left languages such as Arabic and Persian are laid out correctly."
+    },
+    "feedback": "If something is hard to use, please tell us so we can fix it."
+  },
+  "NotFound": {
+    "title": "We couldn't find that page",
+    "body": "The page may have moved, or the link may be wrong.",
+    "cta": "Go to the homepage"
+  }
+}
