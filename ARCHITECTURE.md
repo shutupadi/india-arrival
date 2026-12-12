@@ -31,7 +31,8 @@ src/
   components/
     layout/              Header, footer, selectors, mobile menu
     home/ essentials/ shared/ ui/
-  config/                Brand, currencies, purposes, destinations, verified official resources
+  config/                Brand, currencies, purposes, launch destination list, verified official resources
+  content/               Sourced content: schema (Zod), registry (validates at build), destinations/<slug>.ts
   i18n/                  Locales, routing, request config, message loading, coverage
   lib/                   Business logic (currency, preferences, SEO); framework-agnostic where possible
   messages/              <locale>.json message files (English is the source)

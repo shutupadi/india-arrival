@@ -43,6 +43,8 @@ Dark mode follows `prefers-color-scheme`. All text pairs pass WCAG AA; axe check
 `ExternalLink` (new tab with screen-reader notice), `LanguageSelector`, `CurrencySelector`, `MobileMenu`,
 `LanguageSuggestion`, `CurrencyConverter`, `DestinationFilter`.
 
+Phase 2: `Sourced` (text with numbered source footnotes), `PhotoSlot` (photo with credit, or placeholder), `InrPrice` (₹ first, then ≈ converted), `RatesNote`, `SaveButton`, `SavedPlaces`.
+
 ## Motion
 
 Colour and rotation transitions only (150–200ms). Everything is disabled under `prefers-reduced-motion`.

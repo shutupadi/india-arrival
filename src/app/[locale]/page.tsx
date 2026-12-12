@@ -6,6 +6,7 @@ import type { Locale } from "@/i18n/locales";
 import { buildMetadata } from "@/lib/seo";
 import { FEATURED_DESTINATIONS, LAUNCH_DESTINATIONS } from "@/config/destinations";
 import { brand } from "@/config/brand";
+import { hasGuide } from "@/content/registry";
 import { Hero } from "@/components/home/Hero";
 import { PurposeGrid } from "@/components/home/PurposeGrid";
 import { Section } from "@/components/home/Section";
@@ -40,18 +41,37 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
 
       <Section id="destinations" title={t("destinations.title")} subtitle={t("destinations.subtitle")}>
         <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3">
-          {featured.map((d) => (
-            <li key={d.slug} className="rounded-[var(--radius-card)] border border-border bg-surface p-5">
-              <MapPin aria-hidden className="size-5 text-accent" />
-              <p className="mt-3 text-lg font-semibold text-text" lang="en">
-                {d.name}
-              </p>
-              <p className="text-sm text-muted" lang="en">
-                {d.region}
-              </p>
-              <Badge className="mt-3">{tc("inDevelopment")}</Badge>
-            </li>
-          ))}
+          {featured.map((d) => {
+            const guide = hasGuide(d.slug);
+            const inner = (
+              <>
+                <MapPin aria-hidden className="size-5 text-accent" />
+                <p className="mt-3 text-lg font-semibold text-text" lang="en">
+                  {d.name}
+                </p>
+                <p className="text-sm text-muted" lang="en">
+                  {d.region}
+                </p>
+                <Badge tone={guide ? "brand" : "neutral"} className="mt-3">
+                  {guide ? t("destinations.guideReady") : tc("inDevelopment")}
+                </Badge>
+              </>
+            );
+            return (
+              <li key={d.slug}>
+                {guide ? (
+                  <Link
+                    href={`/explore/${d.slug}`}
+                    className="block h-full rounded-[var(--radius-card)] border border-border bg-surface p-5 transition-colors hover:border-brand"
+                  >
+                    {inner}
+                  </Link>
+                ) : (
+                  <div className="h-full rounded-[var(--radius-card)] border border-border bg-surface p-5">{inner}</div>
+                )}
+              </li>
+            );
+          })}
         </ul>
         <Link href="/explore" className="mt-6 inline-flex min-h-11 items-center font-medium text-brand underline-offset-4 hover:underline">
           {t("destinations.cta")}

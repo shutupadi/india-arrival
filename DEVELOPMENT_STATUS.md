@@ -1,6 +1,6 @@
 # Development status
 
-_Last updated: 2026-12-12 · Phases 0 and 1 complete_
+_Last updated: 2026-12-12 · Phases 0–1 complete (PR #1) · Phase 2 in progress (PR #2)_
 
 Read this first when resuming work. Then ROADMAP.md, ARCHITECTURE.md and the master spec (the original product brief).
 
@@ -13,9 +13,10 @@ Read this first when resuming work. Then ROADMAP.md, ARCHITECTURE.md and the mas
 | Pages | Home, Explore, Plan, Essentials, Safety, 6 purpose pages, My Trips (placeholder), Sign In (placeholder), About, Editorial standards, Privacy, Accessibility, localised 404 |
 | i18n | English complete. Draft, unreviewed UI translations (~17% of keys: nav, header, footer, hero, purposes) for hi, es, fr, de, ar. Others fall back to English. |
 | Currency | Selector + converter; live provider ExchangeRate-API open access with fixture fallback |
+| Content | `src/content`: Delhi, Agra, Jaipur guides (status under_review, AI-assisted research, awaiting Aditya's review before the other 17). Photos: Aditya will supply; slots exist. |
 | Data | No database yet. Draft SQL in `supabase/migrations/0001_foundation.sql` (not applied) |
 | Language chooser | Globe icon opens a grid dialog of the 20 languages with a save-preference checkbox. Decided by Aditya: keep the 20 international languages (no Indian regional set); no first-visit popup. |
-| Tests | 18 unit, 32 e2e (incl. axe on 5 pages, overflow at 7 widths, mobile menu) all passing |
+| Tests | 25 unit, 40 e2e (incl. axe on 5 pages, overflow at 7 widths, mobile menu) all passing |
 
 ### Implemented vs fixtures vs awaiting credentials
 
@@ -41,11 +42,16 @@ Destination names and their states are listed without any other travel facts.
 - `open.er-api.com` could not be reached from the build sandbox, so the live provider is untested end to end;
   the fixture fallback is tested.
 
+## Phase 2 decisions (Aditya)
+
+- Roll out 3 guides (Delhi, Agra, Jaipur) for review first, then the remaining 17 in the same format.
+- Photos are provided by Aditya; we never source photos ourselves.
+- Prices are shown only when an official source publishes them (Jaipur state-monument prices changed on 1 Jan 2026 and are omitted until confirmed officially).
+
 ## Next steps (Phase 2: destination discovery)
 
-1. Content model for destinations/attractions/hidden gems as typed, sourced records (Zod schemas) with verification metadata.
-2. `/explore/[state]/[city]` server-rendered pages with breadcrumbs, JSON-LD and "Add to trip" (stores to a local queue until Phase 4).
-3. Filters (state, season, interests, budget, duration, accessibility).
-4. Research and write sourced content for the 20 launch destinations, starting with Delhi, Agra, Jaipur.
+1. Apply Aditya's review feedback on the 3 guides, then mark them published.
+2. Research the remaining 17 launch destinations in the same format.
+3. Hidden gems content type and section; budget, duration and accessibility filters once data exists.
 5. Essentials articles (`/essentials/[topic]`) with official links and review dates.
 6. Licensed photography pipeline (`next/image`, credits, alt text).
