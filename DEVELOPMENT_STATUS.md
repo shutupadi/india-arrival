@@ -14,7 +14,8 @@ Read this first when resuming work. Then ROADMAP.md, ARCHITECTURE.md and the mas
 | i18n | English complete. Draft, unreviewed UI translations (~17% of keys: nav, header, footer, hero, purposes) for hi, es, fr, de, ar. Others fall back to English. |
 | Currency | Selector + converter; live provider ExchangeRate-API open access with fixture fallback |
 | Data | No database yet. Draft SQL in `supabase/migrations/0001_foundation.sql` (not applied) |
-| Tests | 18 unit, 30 e2e (incl. axe on 5 pages, overflow at 7 widths, mobile menu) all passing |
+| Language chooser | Globe icon opens a grid dialog of the 20 languages with a save-preference checkbox. Decided by Aditya: keep the 20 international languages (no Indian regional set); no first-visit popup. |
+| Tests | 18 unit, 32 e2e (incl. axe on 5 pages, overflow at 7 widths, mobile menu) all passing |
 
 ### Implemented vs fixtures vs awaiting credentials
 

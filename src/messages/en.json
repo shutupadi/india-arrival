@@ -37,7 +37,8 @@
     "suggestion": "{language} is available. Would you like to switch?",
     "suggestionPartial": "{language} is partly translated. Would you like to switch?",
     "switch": "Switch",
-    "dismiss": "No, thanks"
+    "dismiss": "No, thanks",
+    "save": "Save my language preference for future visits"
   },
   "Currency": {
     "label": "Currency",

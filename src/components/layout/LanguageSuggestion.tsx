@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { Globe, X } from "lucide-react";
 import { LOCALES, matchPreferredLocale, type Locale } from "@/i18n/locales";
-import { LOCALE_COOKIE } from "@/i18n/routing";
+import { hasSavedLocale } from "@/lib/locale-switch";
 import type { LocaleCoverage } from "@/i18n/coverage";
 import { useSwitchLocale } from "./LanguageSelector";
 import { Container } from "@/components/ui/Container";
@@ -24,7 +24,7 @@ export function LanguageSuggestion({ coverage }: { coverage: LocaleCoverage[] })
   useEffect(() => {
     try {
       if (window.localStorage.getItem(STORAGE_KEY)) return;
-      if (document.cookie.split("; ").some((c) => c.startsWith(`${LOCALE_COOKIE}=`))) return;
+      if (hasSavedLocale()) return;
     } catch {
       return;
     }

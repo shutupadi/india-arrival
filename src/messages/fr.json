@@ -22,7 +22,8 @@
     "label": "Langue",
     "choose": "Choisir une langue",
     "switch": "Changer",
-    "dismiss": "Non merci"
+    "dismiss": "Non merci",
+    "save": "Enregistrer ma préférence de langue pour mes prochaines visites"
   },
   "Currency": {
     "label": "Devise",

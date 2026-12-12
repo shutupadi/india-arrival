@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1 · 2026-12-12
+
+### Changed
+- Language selector is now a grid dialog opened from the globe icon on every page: native names, each language's name in the current interface language, translation status, and a "Save my language preference for future visits" checkbox (ticked by default; unticking clears any saved preference).
+- First-time visitors still get only the suggestion bar, not a popup (decision by Aditya).
+
 ## 0.1.0 · 2026-12-12 · Phases 0 and 1
 
 ### Added

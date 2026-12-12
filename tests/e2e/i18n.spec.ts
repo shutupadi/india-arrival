@@ -61,3 +61,23 @@ test("partially translated languages are not indexed", async ({ page }) => {
   await page.goto("/");
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /index, follow/);
 });
+
+test("language grid opens as a dialog and closes with Escape", async ({ page }) => {
+  await page.goto("/");
+  await page.getByTestId("language-button").first().click();
+  const dialog = page.getByRole("dialog", { name: "Choose a language" });
+  await expect(dialog).toBeVisible();
+  await expect(dialog.getByTestId("language-save")).toBeChecked();
+  await page.keyboard.press("Escape");
+  await expect(dialog).toBeHidden();
+});
+
+test("unticking 'save my preference' does not remember the language", async ({ page }) => {
+  await page.goto("/");
+  await page.getByTestId("language-button").first().click();
+  await page.getByTestId("language-save").uncheck();
+  await page.getByTestId("language-option-es").click();
+  await expect(page).toHaveURL(/\/es$/);
+  await page.goto("/safety");
+  await expect(page).toHaveURL(/\/safety$/);
+});

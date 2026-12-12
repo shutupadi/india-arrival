@@ -21,12 +21,7 @@ export async function Header() {
           <NavLinks />
         </nav>
         <div className="flex items-center gap-0.5">
-          <div className="hidden sm:block">
-            <LanguageSelector coverage={coverage} />
-          </div>
-          <div className="sm:hidden">
-            <LanguageSelector coverage={coverage} compact />
-          </div>
+          <LanguageSelector coverage={coverage} />
           <div className="hidden lg:block">
             <CurrencySelector />
           </div>

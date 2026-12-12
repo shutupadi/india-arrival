@@ -22,7 +22,8 @@
     "label": "Sprache",
     "choose": "Sprache wählen",
     "switch": "Wechseln",
-    "dismiss": "Nein, danke"
+    "dismiss": "Nein, danke",
+    "save": "Meine Spracheinstellung für künftige Besuche speichern"
   },
   "Currency": {
     "label": "Währung",
