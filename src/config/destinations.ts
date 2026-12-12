@@ -29,4 +29,4 @@ export const LAUNCH_DESTINATIONS = [
 export type LaunchDestination = (typeof LAUNCH_DESTINATIONS)[number];
 
 /** Destinations featured on the homepage (a short list keeps the page light). */
-export const FEATURED_DESTINATIONS = ["delhi", "jaipur", "varanasi", "kochi", "goa", "rishikesh"] as const;
+export const FEATURED_DESTINATIONS = ["delhi", "agra", "jaipur", "varanasi", "kochi", "goa"] as const;

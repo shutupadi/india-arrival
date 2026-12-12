@@ -6,6 +6,7 @@ import { buildMetadata } from "@/lib/seo";
 import { Container } from "@/components/ui/Container";
 import { Badge } from "@/components/ui/Badge";
 import { ButtonLink } from "@/components/ui/ButtonLink";
+import { SavedPlaces } from "@/components/shared/SavedPlaces";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/trips">): Promise<Metadata> {
   const { locale } = await params;
@@ -37,6 +38,7 @@ export default async function TripsPage({ params }: PageProps<"/[locale]/trips">
           </ButtonLink>
         </div>
       </div>
+      <SavedPlaces />
     </Container>
   );
 }

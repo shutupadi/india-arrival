@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.2.0 · 2026-12-12 · Phase 2 (part 1: first three guides)
+
+### Added
+- Sourced content model (`src/content/schema.ts`): every fact carries source IDs; sources record publisher, official/editorial and access date; records have status, last-verified and next-review dates. Build fails on unknown sources or regions.
+- Researched guides for Delhi, Agra and Jaipur (status: under review, shown with a draft notice and `noindex` until published).
+- Destination page `/explore/[slug]`: overview, getting there, places to visit with official hours and ticket prices (₹ plus approximate conversion in the visitor's currency), time-bound notices (e.g. Delhi Biennale ticketing until 21 March 2027), tips, numbered footnotes, sources list, at-a-glance box, nearby destinations, JSON-LD and breadcrumbs.
+- Photo slots with required credit and licence (`public/media/destinations/`); a placeholder shows until photos are supplied.
+- "Save for my trip" on destinations and attractions, stored on the device and listed in My Trips.
+- Explore filters: interest, travel month, guides only. Homepage destination cards link to available guides.
+
 ## 0.1.1 · 2026-12-12
 
 ### Changed

@@ -6,7 +6,7 @@ Status key: ✅ done · 🟡 in progress · ⬜ not started
 | --- | --- | --- |
 | 0 | Foundation: architecture, sitemap, design system, data model, docs, tooling, CI | ✅ |
 | 1 | Landing page, header/footer, language and currency selectors, purpose selection, entry pages, i18n | ✅ |
-| 2 | Destination database and pages, search and filters, hidden gems, travel essentials articles, seasonal guide, first 20 researched destinations | ⬜ next |
+| 2 | Destination database and pages, search and filters, hidden gems, travel essentials articles, seasonal guide, first 20 researched destinations | 🟡 3 of 20 guides awaiting review |
 | 3 | Safety Centre: solo and women resources, emergency assistance button, embassy directory, offline safety | ⬜ |
 | 4 | Itinerary and notes app (guest, IndexedDB), editor, drag and drop, checklists, autosave, PDF/calendar export | ⬜ |
 | 5 | Railway guide (incl. 2AC guidance), route comparison, local transport, "What should I pay?", expenses, prices in local + chosen currency | ⬜ |

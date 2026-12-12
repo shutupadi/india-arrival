@@ -78,8 +78,9 @@
     },
     "destinations": {
       "title": "Popular destinations",
-      "subtitle": "Researched guides for our first 20 destinations are being written now. Each one will list its sources and the date it was last checked.",
-      "cta": "See all destinations"
+      "subtitle": "Our first researched guides are live. Each one lists its sources and the date it was last checked, with more destinations on the way.",
+      "cta": "See all destinations",
+      "guideReady": "Guide available"
     },
     "planner": {
       "title": "Plan your own itinerary",
@@ -225,14 +226,40 @@
     "metaTitle": "Explore India",
     "metaDescription": "Discover destinations across India. Researched guides with sources and verification dates.",
     "title": "Explore India",
-    "subtitle": "We're researching detailed guides for our first 20 destinations. Here's where we're starting.",
+    "subtitle": "Our first researched guides are live, with sources and verification dates. More of our 20 launch destinations are on the way.",
     "searchLabel": "Filter destinations",
     "searchPlaceholder": "Search by city or state",
     "count": "{count, plural, =0 {No destinations match} one {# destination} other {# destinations}}",
     "empty": "No destinations match “{query}”. Try a city or state name.",
     "guideStatus": "Guide in research",
     "comingTitle": "Coming next",
-    "comingBody": "Filters for season, budget, interests, accessibility and travel style, hidden gems, and destination pages with maps, costs and etiquette."
+    "comingBody": "Guides for the remaining 17 launch destinations, hidden gems, and filters for budget, trip length, accessibility and travel style.",
+    "guideReady": "Guide available",
+    "filterCategory": "Interest",
+    "filterMonth": "Travel month",
+    "anyCategory": "Any interest",
+    "anyMonth": "Any month",
+    "onlyGuides": "Only show places with a guide",
+    "categories": {
+      "mountains": "Mountains",
+      "beaches": "Beaches",
+      "heritage": "Heritage",
+      "monuments": "Historical monuments",
+      "wildlife": "Wildlife",
+      "adventure": "Adventure",
+      "spiritual": "Spiritual",
+      "architecture": "Architecture",
+      "food": "Food",
+      "nightlife": "Nightlife",
+      "shopping": "Shopping",
+      "rural": "Rural tourism",
+      "luxury": "Luxury",
+      "backpacking": "Backpacking",
+      "photography": "Photography",
+      "festivals": "Festivals",
+      "wellness": "Wellness",
+      "hiddenGems": "Hidden gems"
+    }
   },
   "Plan": {
     "metaTitle": "Plan your trip to India",
@@ -323,7 +350,10 @@
     "emptyTitle": "No trips yet",
     "emptyBody": "The trip planner is the next big piece we're building. Trips will be saved on your device, so you won't need an account.",
     "explore": "Explore destinations",
-    "purpose": "Choose your purpose"
+    "purpose": "Choose your purpose",
+    "savedTitle": "Saved places",
+    "remove": "Remove {name}",
+    "savedEmpty": "Places you save from destination guides will appear here."
   },
   "SignIn": {
     "metaTitle": "Sign in",
@@ -380,5 +410,49 @@
     "title": "We couldn't find that page",
     "body": "The page may have moved, or the link may be wrong.",
     "cta": "Go to the homepage"
+  },
+  "Destination": {
+    "breadcrumbExplore": "Explore India",
+    "lastVerified": "Last verified {date}",
+    "draftTitle": "Draft guide, awaiting editorial review",
+    "draftBody": "This guide was researched from the sources listed below and is waiting for review by our editors. Always confirm times and prices before you travel.",
+    "englishOnly": "This guide is currently available in English only.",
+    "atAGlance": "At a glance",
+    "bestTime": "Coolest months",
+    "airports": "Airports",
+    "stations": "Main railway stations",
+    "overview": "Overview",
+    "gettingThere": "Getting there",
+    "localTransport": "Getting around",
+    "notices": "Important right now",
+    "noticeUntil": "Applies until {date}",
+    "placesToVisit": "Places to visit",
+    "hours": "Opening hours",
+    "tickets": "Entry fees",
+    "ticketLabels": {
+      "foreign": "Foreign visitors",
+      "saarcBimstec": "SAARC and BIMSTEC citizens",
+      "indian": "Indian citizens and OCI cardholders",
+      "mainMausoleum": "Main mausoleum (optional add-on)",
+      "under15": "Children under 15"
+    },
+    "free": "Free",
+    "approx": "≈ {amount}",
+    "officialSite": "Official website",
+    "tips": "Good to know",
+    "nearby": "Nearby destinations",
+    "sources": "Sources",
+    "official": "Official",
+    "editorial": "News or editorial",
+    "accessed": "Accessed {date}",
+    "save": "Save for my trip",
+    "saved": "Saved",
+    "savedHint": "Saved places appear in My Trips. You'll be able to add them to a specific day once the trip planner launches.",
+    "photoPending": "Photo coming soon",
+    "photoCredit": "Photo: {credit} · {licence}",
+    "readGuide": "Read guide",
+    "sourceRef": "Source {n}",
+    "ratesNote": "Official prices are in rupees. Conversions are approximate.",
+    "ratesFixture": "* Sample exchange rates for development, not real rates."
   }
 }
